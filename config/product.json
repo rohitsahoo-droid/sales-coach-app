@@ -1,0 +1,13 @@
+{
+  "name": "Sales AI",
+  "description": "An AI-powered revenue acceleration platform that helps sales teams shorten deal cycles, improve win rates, and forecast with confidence. Sales AI combines conversation intelligence, pipeline analytics, and guided selling workflows into a single platform.",
+  "benefits": [
+    "Real-time deal coaching that surfaces buyer signals and recommended next actions during live calls",
+    "Automated CRM updates that eliminate manual data entry and reduce administrative overhead by 6+ hours per rep per week",
+    "Predictive forecasting with 94% accuracy by analyzing pipeline velocity, historical patterns, and buyer engagement signals",
+    "Guided selling playbooks that adapt to each deal stage and buyer persona in real time",
+    "Conversation intelligence with full transcript search, sentiment analysis, and objection tracking across every call"
+  ],
+  "pricing": "Starts at $89 per seat per month (annual). Enterprise tier at $149 per seat per month includes dedicated support, custom integrations, and advanced analytics. 14-day free trial with full platform access.",
+  "category": "SaaS / Revenue Intelligence"
+}

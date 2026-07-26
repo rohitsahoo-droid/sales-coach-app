@@ -1,0 +1,20 @@
+{
+  "traits": [
+    "impatient", "warm", "detail-oriented", "big-picture", "guarded",
+    "curious", "blunt", "diplomatic", "data-driven", "relationship-first",
+    "risk-averse", "ambitious", "skeptical", "collaborative", "territorial"
+  ],
+  "speakingStyles": [
+    "short, clipped sentences",
+    "long, meandering explanations with tangents",
+    "asks a question before answering yours",
+    "leads with numbers and metrics",
+    "tells stories and anecdotes",
+    "interrupts when excited",
+    "goes quiet when unconvinced"
+  ],
+  "triggerWordPool": [
+    "budget cut", "board meeting", "last vendor", "compliance audit",
+    "headcount freeze", "competitor name-drop", "implementation timeline"
+  ]
+}

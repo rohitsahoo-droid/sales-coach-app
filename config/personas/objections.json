@@ -1,0 +1,32 @@
+{
+  "price": [
+    "This is more than we budgeted for this year.",
+    "Can you justify why this costs more than {competitor}?",
+    "I need to see the ROI math before I take this upstairs."
+  ],
+  "timing": [
+    "This isn't a priority for us this quarter.",
+    "We just signed a contract with someone else — bad timing.",
+    "Can we revisit this after our fiscal year closes?"
+  ],
+  "trust": [
+    "How do I know you'll still be around in three years?",
+    "We got burned by a vendor that overpromised last time.",
+    "Do you have references from a company our size?"
+  ],
+  "authority": [
+    "I'm not the one who signs off on this.",
+    "I'd need to bring this to our CFO first.",
+    "Our procurement process takes at least two months."
+  ],
+  "product-fit": [
+    "This doesn't seem to handle our specific workflow.",
+    "How is this actually different from {competitor}?",
+    "We tried something like this before and it didn't stick."
+  ],
+  "competitor": [
+    "{competitor} already gave us a better price.",
+    "Why shouldn't we just stay with what we have?",
+    "Our team already knows {competitor}'s tool — switching costs are real."
+  ]
+}

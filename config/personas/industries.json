@@ -1,0 +1,38 @@
+[
+  {
+    "name": "SaaS / B2B Software",
+    "companySizes": ["11-50", "51-200", "201-1000", "1000+"],
+    "commonPainPoints": ["tool sprawl", "low adoption", "integration debt", "slow onboarding"],
+    "commonGoals": ["consolidate vendors", "prove ROI to the board", "reduce churn", "scale without headcount"]
+  },
+  {
+    "name": "Manufacturing",
+    "companySizes": ["51-200", "201-1000", "1000+"],
+    "commonPainPoints": ["supply chain delays", "downtime costs", "aging equipment", "compliance overhead"],
+    "commonGoals": ["reduce unplanned downtime", "cut waste", "modernize the floor", "pass the next audit"]
+  },
+  {
+    "name": "Healthcare",
+    "companySizes": ["11-50", "51-200", "201-1000"],
+    "commonPainPoints": ["staff burnout", "compliance risk", "fragmented records", "patient wait times"],
+    "commonGoals": ["reduce administrative burden", "stay HIPAA compliant", "improve patient outcomes"]
+  },
+  {
+    "name": "Financial Services",
+    "companySizes": ["51-200", "201-1000", "1000+"],
+    "commonPainPoints": ["regulatory pressure", "legacy systems", "fraud risk", "slow approvals"],
+    "commonGoals": ["cut approval time", "reduce fraud losses", "modernize without downtime"]
+  },
+  {
+    "name": "Retail / E-commerce",
+    "companySizes": ["11-50", "51-200", "201-1000"],
+    "commonPainPoints": ["cart abandonment", "inventory blind spots", "thin margins", "seasonal spikes"],
+    "commonGoals": ["lift conversion rate", "protect margin", "handle peak load"]
+  },
+  {
+    "name": "Professional Services",
+    "companySizes": ["11-50", "51-200"],
+    "commonPainPoints": ["billable-hour leakage", "manual reporting", "client churn"],
+    "commonGoals": ["improve utilization", "win bigger accounts", "reduce admin time"]
+  }
+]
