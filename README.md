@@ -1,4 +1,4 @@
-# Pace — AI Sales Coach
+# Sales Coach 
 
 A real-time AI-powered sales coaching application with voice conversation, streaming speech-to-text, and Gemini-powered prospect responses.
 
